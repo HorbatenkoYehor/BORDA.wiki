@@ -3,3 +3,5 @@
 [User Story Mapping For BugTracker](https://trello.com/b/flG9SBVl/user-story-mapping-for-bugtracker)
 
 [Kanban Development Board](https://trello.com/b/THEiKP1f/kanban-development-board)
+
+[Useful links for study](https://docs.google.com/document/d/1vRVcFBlzfeW5tvsmNuV8u4_ms5CEeOIiSLHzr1rsuSE/edit?usp=sharing)
