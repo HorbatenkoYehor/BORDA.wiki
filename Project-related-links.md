@@ -8,4 +8,3 @@
 
 [Design of pages](https://www.figma.com/team_invite/redeem/PfR4Ba7V2G3bmpdAUlYjYl)
 
-[Validation in Spring Boot](https://m.habr.com/ru/post/536612/)
